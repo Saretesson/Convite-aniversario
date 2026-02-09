@@ -1,0 +1,163 @@
+body{
+    margin:0;
+    background: linear-gradient(180deg,#f8f9ff,#ecebff);
+    font-family: 'poppins', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+    color: #333;
+}
+
+.fundo{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg,#f8f9ff, #d8caeb);
+    z-index: 0;
+}
+
+.card{
+    width: 92vw;
+    max-width: 450px;
+    min-height: 400px;
+    height: auto;
+
+    background: #cdb9e8;
+    border-radius: 15px;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 25px 220px 25px;
+    box-shadow: 0 20px 60px rgba(127, 91, 205, 0.5);
+    z-index: 2;
+}
+
+.logo{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.topo{
+    letter-spacing: 3px;
+    font-size: 13px;
+    color: #3d2c63
+}
+
+h1{
+    color: white;
+    font-weight: 400;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.sub{
+    color: #f3ecff;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.info{
+    margin-top: 20px;
+    color: white;
+    line-height: 1.7;
+}
+
+.confirmar{
+    margin-top: 25px;
+}
+
+.botoes{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn{
+    padding: 14px 18px;
+    min-width: 140px;
+    border: none;
+    border-radius: 30px;
+    background: #5b3aa4;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn.nao{
+    background: white;
+    color: #5b3aa4;
+}
+
+.silhueta{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    width: 140%;
+
+    bottom: -90px;
+    max-width: none;
+    border-radius: 0 0 20px 20px;
+    filter: brightness(0.80) contrast(1.1);
+}
+
+.stars{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: -50px;
+    left: 0;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.star{
+    position: fixed;
+    background: #a46bea;
+    border-radius: 50%;
+    box-shadow: 0 0 6px #b57aff, 0 0 12px #7b2fff;
+    animation: flutuar linear infinite;
+}
+
+@keyframes flutuar{
+    from{transform: translateY(-50px);}
+    to{transform: translateY(120vh);}
+}
+
+@media (max-width: 600px){
+
+  body{
+    padding:0;
+    align-items:flex-start;
+  }
+
+  .card{
+    width: 96vw;      /* quase tela toda */
+    min-height: 96vh; /* ocupa altura toda */
+    border-radius: 0; /* fica estilo app */
+    padding: 40px 20px 200px 20px;
+  }
+
+}
+
+.map-link{
+    display: inline-block;
+    margin-top: 10px;
+    color: #c14dff;
+    font-weight: bold;
+    text-align: center;
+    display: block;
+}
